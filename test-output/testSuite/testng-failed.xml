@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [testSuite]" guice-stage="DEVELOPMENT">
+  <parameter name="UserName" value="admin"/>
+  <parameter name="Password" value="password"/>
+  <test thread-count="5" parallel="classes" name="smoke test(failed)">
+    <classes>
+      <class name="seleniumTest.NGTest2">
+        <methods>
+          <include name="AfterTextExecution"/>
+          <include name="RunBeforeTest"/>
+          <include name="testWithDataProvider" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- seleniumTest.NGTest2 -->
+    </classes>
+  </test> <!-- smoke test(failed) -->
+</suite> <!-- Failed suite [testSuite] -->

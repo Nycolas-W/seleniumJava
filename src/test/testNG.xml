@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name = "testSuite">
+	
+	<parameter name="UserName" value="admin"></parameter>
+	<parameter name="Password" value="password"></parameter>
+	<test name = "smoke test" parallel="classes">
+		
+		<classes>
+		
+		<class name="seleniumTest.NGTest">
+		</class>
+			<class name="seleniumTest.NGTest2">
+				<methods>
+					<include name ="testWithDataProvider">
+					</include>
+				</methods>
+			</class>
+		
+		</classes>
+		
+	</test>
+</suite>
